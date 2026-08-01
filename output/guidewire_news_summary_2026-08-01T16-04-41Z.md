@@ -1,0 +1,7 @@
+Guidewire Software and Duck Creek Technologies are driving a decisive shift toward agentic AI within insurance core platforms, with Duck Creek’s recent launches of an insurance-native AI platform, Product Configurator, and acquisition of Send positioning it to compress policy implementation timelines by up to 50 percent while linking underwriting directly to core processing.  
+
+These moves intensify the long-standing platform rivalry, as Duck Creek also added reinsurance management tools, multi-country capabilities, and a new CTO to support London Market expansion, while Guidewire refines its cloud-and-AI narrative through board refreshment and ProNavigator integration amid steady institutional accumulation and analyst support at elevated price targets.  
+
+Broader vendor activity, including Majesco’s leadership recognition in core and policy-administration rankings plus DXC’s life-platform migrations, underscores that carriers are prioritizing AI-augmented modernization over traditional upgrades, with McKinsey and Deloitte noting potential productivity gains nearing 90 percent when agentic workflows replace legacy configuration layers.  
+
+For investors, the pattern signals accelerating replacement cycles and margin expansion for vendors that embed autonomous decisioning into core systems, yet it also raises execution risk around data quality, regulatory acceptance of AI outputs, and the ability of incumbents to defend installed bases against faster-moving specialists.
