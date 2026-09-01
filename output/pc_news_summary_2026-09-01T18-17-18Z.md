@@ -1,0 +1,7 @@
+P&C carriers delivered record returns on average equity of 16.8 percent globally in 2025, fueled by the strongest U.S. underwriting results in years and enabling $6.2 billion in policyholder refunds as profits rebounded sharply.  
+
+Zurich saw property-casualty premiums climb on surging data-center demand, while Patriot Select closed a $310 million catastrophe reinsurance program and Inszone Insurance Services rose to twenty-second among the nation’s largest agencies. At the same time, AIG’s CEO warned that the AI-driven data-center boom is “maxing out” capacity, prompting AM Best to urge carriers to overhaul exposure modeling for these high-value risks.  
+
+Insurtech momentum accelerated with Qumis deploying AI agents for coverage analysis and EVER expanding its platform, while Federato research revealed a stark gap between leaders claiming real-time portfolio control and underwriters still lacking it. Florida carriers now face a direct 2026 hurricane stress test, and Verisk projects average annual insured catastrophe losses will reach $171 billion, underscoring the need for tighter climate-risk pricing.  
+
+For investors, the combination of peak 2025 returns, slowing premium growth into 2026, and concentrated exposure to data centers and severe weather signals both attractive cash-flow generation and rising volatility; selective underwriting discipline and technology adoption will likely separate outperformers from those forced to cede market share or capital.

@@ -1,0 +1,5 @@
+On X today, P&C insurance professionals are dissecting the ripple effects of Q3 catastrophe losses and the resulting pressure on reinsurance pricing ahead of January renewals. 
+
+Analysts and carriers highlight how elevated claims from hurricanes and wildfires are accelerating rate hikes in homeowners lines, with many noting that primary insurers are pushing for higher retentions to manage ceded premium costs. Conversations also touch on the uneven impact across regions, with Florida and California carriers voicing concerns over regulatory pushback on rate filings amid inflation-driven repair expenses.
+
+A secondary thread focuses on emerging opportunities in parametric products and AI-driven underwriting tools, as executives debate whether these innovations can offset traditional volatility in a hardening market.
