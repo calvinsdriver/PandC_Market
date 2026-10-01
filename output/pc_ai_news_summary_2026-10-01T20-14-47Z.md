@@ -1,0 +1,7 @@
+P&C carriers are embedding agentic AI platforms and specialized machine-learning models directly into underwriting and claims workflows, with Duck Creek’s new insurance-native system and Cowbell’s AI-native underwriting engine among the latest deployments that automate risk assessment and loss adjustment at scale.  
+
+Insurtech entrants such as Soteris and KYND are targeting previously hidden profit leaks and cyber exposures through granular AI detection tools, while established vendors including Guidewire and Convr expand similar capabilities for larger carriers; concurrently, Tokio Marine’s selection of Monitaur for enterprise AI governance signals that oversight infrastructure is becoming a prerequisite for deployment.  
+
+Climate-risk modeling is shifting toward hyperlocal, AI-driven weather analytics, and a handful of U.S. insurers—State Farm, USAA, and Allstate—continue to dominate AI patent filings, underscoring a widening technology gap between leaders and the broader market.  
+
+KPMG data reveal that most carriers still prioritize cost reduction over growth initiatives and face regulatory pushback on automated decisions, prompting new liability products from HSB and others that cover AI-induced losses; investors should therefore distinguish between platform vendors delivering measurable ROI and carriers whose AI spend has yet to translate into underwriting or claims advantage.

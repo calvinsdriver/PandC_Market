@@ -1,0 +1,7 @@
+Leadership transitions at The Hartford and AIG’s Lexington unit are unfolding against a backdrop of the strongest U.S. P&C underwriting results in years, with the industry posting a 92.4 combined ratio as premium growth moderates. Verisk and APCIA data underscore sustained profitability even as property rates ease globally in real estate and hospitality lines while casualty markets diverge by region.  
+
+Connecticut’s proposed 4.9 percent workers’ compensation loss-cost reduction and competing Florida property-insurance reform proposals highlight ongoing regulatory efforts to address affordability, even as fronting arrangements expand their role and introduce new relationship risks flagged in AM Best analysis. Canadian carriers maintain a stable outlook from AM Best, supported by resilient contributions to the broader economy.  
+
+Insurers are accelerating adoption of agentic AI for continuous portfolio management and claims automation, with tools from Cozmo and Aon’s new risk diagnostics aimed at sharpening commercial lines competitiveness. PNC Bank’s expanded treasury solution for P&C payments further signals infrastructure modernization.  
+
+For investors, these developments point to durable margin expansion tempered by state-level pricing pressure and the need to manage emerging operational risks in fronting and AI deployments. Carriers that integrate diagnostics and automation while navigating affordability mandates are positioned to capture share in a still-profitable but increasingly scrutinized market.
