@@ -1,0 +1,7 @@
+U.S. property and casualty carriers posted a 92.4 combined ratio through the first half of 2026, generating strong underwriting profits that enabled $6.2 billion in policyholder returns even as premium growth slowed sharply. Verisk data highlighted persistent line-specific and geographic pressures, while Zurich Insurance recorded a 7 percent rise in P&C premiums and exceeded solvency targets.  
+
+Texas emerged as one of the least affordable markets amid compounding costs, prompting state-level actions to improve availability and prompting carriers to refine pricing and risk selection. Lists of top personal-lines writers continued to feature Chubb, Progressive, Travelers, and Allstate, with Chubb singled out by analysts as the strongest large-cap franchise despite already full valuations.  
+
+PNC Bank introduced a dedicated treasury-management solution for P&C payments, and GuideStone expanded coverage for North Carolina churches, illustrating how incumbents and specialists are layering new capabilities onto core offerings. Swiss Re noted that returns are normalizing after an outlier period, signaling that the recent profit surge may moderate.  
+
+For investors, the combination of solid balance sheets, selective growth, and lingering affordability headwinds points to a market favoring disciplined underwriters with diversified books and technology-enabled distribution over pure premium-volume plays.

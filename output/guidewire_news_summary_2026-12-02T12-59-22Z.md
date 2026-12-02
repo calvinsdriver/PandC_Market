@@ -1,0 +1,7 @@
+Duck Creek Technologies has seized the lead in embedding agentic AI directly into insurance core platforms, launching a dedicated underwriting-and-claims suite and acquiring Send to stitch AI-driven decisioning into its full policy lifecycle. The moves have produced record bookings, fresh Gartner recognition as the furthest-vision leader in North American SaaS P&C cores, and rapid deployments at carriers such as Capricorn Mutual and Mutual Benefit Group.  
+
+Guidewire Software is countering with its own AI workflow tools and a potential $2.1 billion purchase of hyperexponential, while also securing new mandates such as Lititz Mutual’s adoption of ProNavigator. Both vendors are racing to convert legacy modernization projects into AI-native operating systems rather than simple replacements, a shift that McKinsey and Deloitte analyses now tie to multi-year cost avoidance and competitive agility.  
+
+Spending patterns confirm the pivot: P&C insurers are reallocating budgets toward core systems and data layers that can host agentic capabilities, while London-market and large mutual carriers accelerate overhauls to keep pace. Vendors slow to integrate autonomous AI risk losing ground to those offering end-to-end platforms that reduce manual processes and shorten cycle times.  
+
+For investors, the consolidation and product cadence signal that scale plus AI depth will determine share gains over the next three years, with execution risk highest for carriers still deferring core replacement.

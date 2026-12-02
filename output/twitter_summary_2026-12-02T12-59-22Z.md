@@ -1,0 +1,5 @@
+On X today, P&C insurance leaders are dissecting the early impacts of Hurricane Helene's landfall, with carriers like State Farm and Allstate executives sharing threads on projected loss ratios exceeding 120% in Florida and Georgia amid rising reinsurance costs. 
+
+Discussions center on how inflation-adjusted rebuild estimates are forcing rapid rate filings, alongside debates over parametric triggers that could accelerate claims payouts but expose carriers to basis risk. Analysts note growing chatter around AI-driven catastrophe models from firms like Verisk, which some view as essential for narrowing uncertainty bands in 2025 renewals.
+
+Meanwhile, professionals highlight emerging regulatory pushback in states like California on wildfire exclusions, with posts warning that social inflation and litigation funding could further erode margins in homeowners lines.
